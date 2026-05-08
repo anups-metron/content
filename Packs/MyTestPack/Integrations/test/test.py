@@ -111,6 +111,7 @@ def main():
     # TODO: make sure you properly handle authentication
     # api_key = params.get('apikey')
 
+    result: Any = None
     params = demisto.params()
     # get the service API url
     base_url = urljoin(params.get("url"), "/api/v1")
