@@ -1,0 +1,21 @@
+{
+    "name": "MyTestPack",
+    "description": "Testing new pack",
+    "support": "partner",
+    "currentVersion": "1.0.0",
+    "author": "Anup Sindagi",
+    "url": "",
+    "email": "",
+    "categories": [
+        "Analytics & SIEM"
+    ],
+    "tags": [],
+    "useCases": [],
+    "keywords": [],
+    "marketplaces": [
+        "xsoar",
+        "marketplacev2"
+    ],
+    "firstCreated": "2026-05-08T09:07:35Z",
+    "githubUser": []
+}
